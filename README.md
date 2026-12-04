@@ -14,6 +14,7 @@
 | --- | --- |
 | [python-notes](https://github.com/spyderman1123/python-notes) | 学习笔记 + 可运行示例：装饰器、深浅拷贝、OOP 进阶、并发与 GIL、Socket。每个脚本都实际跑过，附踩坑记录 |
 | [python-notes/practice](https://github.com/spyderman1123/python-notes/tree/main/practice) | 2026-08 至今跟课敲的 58 个练习文件，原样保留，不做美化 |
+| [mall-api](https://github.com/spyderman1123/mall-api) | 商城后端：Express + Sequelize + PostgreSQL，JWT 鉴权、下单事务、库存回滚，48 项冒烟测试全通过 |
 | [mall-frontend](https://github.com/spyderman1123/mall-frontend) | Vue 商城前端，[在线 Demo](https://mall-frontend-phi.vercel.app) |
 
 ## 技术栈
